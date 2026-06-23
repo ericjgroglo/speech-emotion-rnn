@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "Speech Emotion RNN: Classifying Emotion from Speech with a Stacked-LSTM Network"
+authors:
+  - family-names: "Grossman-Glover"
+    given-names: "Eric"
+    affiliation: "Department of Neuroscience, Pomona College"
+version: 1.0.0
+date-released: 2025-12-10
+license: MIT
+url: "https://github.com/ericjgroglo/speech-emotion-rnn"
+keywords:
+  - speech emotion recognition
+  - recurrent neural network
+  - LSTM
+  - MFCC
+  - RAVDESS
+references:
+  - type: data
+    title: "RAVDESS Emotional Speech Audio"
+    authors:
+      - family-names: "Livingstone"
+        given-names: "Steven R."
+      - family-names: "Russo"
+        given-names: "Frank A."
+    year: 2018
+    license: CC-BY-NC-SA-4.0
+    url: "https://www.kaggle.com/datasets/uwrfkaggler/ravdess-emotional-speech-audio"
